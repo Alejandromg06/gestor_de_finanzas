@@ -1,0 +1,13 @@
+{
+    "app_id": "org.Alejandro.finanzas",
+    "app_name": "Finanzas Alejandro muñoz",
+    "version": "1.0.0",
+
+    "assets_dir": "src/assets",
+
+    "android": {
+        "adaptive_icon_background": "#FFFFFF",
+        "adaptive_icon_foreground": "icon.png",
+        "splash_image": "splash.png"
+    }
+}
